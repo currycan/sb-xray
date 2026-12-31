@@ -9,7 +9,7 @@
   "cloudflared": "2026.12.2",
   "x_ui": "3.13.5",
   "sing_box": "1.14.12",
-  "xray": "26.12.22",
+  "xray": "26.12.31",
   "crypctl": "v26.2.6+fe6a800",
   "crypctl_sha": "fe6a8008124474f9c85f9375358e3cc8ee3489e4",
   "acme_sh": "3.1.3",
